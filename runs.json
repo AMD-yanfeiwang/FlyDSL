@@ -1,8 +1,23 @@
 {
  "schema": 1,
- "updated": "2026-12-11T09:10:46Z",
+ "updated": "2026-12-12T02:25:07Z",
  "repo": "AMD-yanfeiwang/FlyDSL",
  "runs": [
+  {
+   "run_id": 48751947836,
+   "pr": null,
+   "commit": "547fbc2deb9e7274bf7a2408a64bff2dcc25bafe",
+   "branch": "main",
+   "event": "schedule",
+   "title": "Fly DSL test",
+   "status": "queued",
+   "conclusion": null,
+   "url": "https://github.com/AMD-yanfeiwang/FlyDSL/actions/runs/48751947836",
+   "created_at": "2026-12-11T09:12:49Z",
+   "updated_at": "2026-12-11T09:13:04Z",
+   "actor": "AMD-yanfeiwang",
+   "jobs": []
+  },
   {
    "run_id": 48497111170,
    "pr": null,
