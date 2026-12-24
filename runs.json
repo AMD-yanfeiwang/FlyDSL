@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "updated": "2026-12-24T10:13:03Z",
+ "updated": "2026-12-24T12:42:48Z",
  "repo": "AMD-yanfeiwang/FlyDSL",
  "runs": [
   {
@@ -25,11 +25,11 @@
    "branch": "main",
    "event": "push",
    "title": "[Bugfix] Preserve full benchmark keys in the table parsed by CI (#1615)",
-   "status": "queued",
-   "conclusion": null,
+   "status": "completed",
+   "conclusion": "cancelled",
    "url": "https://github.com/AMD-yanfeiwang/FlyDSL/actions/runs/51334757744",
    "created_at": "2026-12-23T12:41:24Z",
-   "updated_at": "2026-12-23T12:42:07Z",
+   "updated_at": "2026-12-24T12:42:08Z",
    "actor": "AMD-yanfeiwang",
    "jobs": []
   },
